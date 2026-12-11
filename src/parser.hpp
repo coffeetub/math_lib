@@ -105,7 +105,7 @@ private:
     token current_token;
 
 
-    void advance() { current_token = lex.get_token(); }
+    void advance() { current_token = lex.getToken(); }
 
     bool check(TT t) const { return current_token.type == t; }
 
@@ -175,7 +175,7 @@ private:
     }
 
     bool at_comparison_op() const {
-        return check(TT::EQ_EQ) || check(TT::NOT_EQ) || check(TT::LT) ||
+        return check(TT::EQ) || check(TT::NE) || check(TT::LT) ||
                check(TT::GT) || check(TT::LE) || check(TT::GE);
     }
 
