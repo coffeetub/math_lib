@@ -1,5 +1,11 @@
+
+#pragma once
+/*
+lexer code for the parser it uses a simple state machine to tokenize the input string into tokens defined in TokenType enum.
+The lexer recognizes numbers, complex numbers, strings, identifiers, keywords, operators, and punctuation.
+*/
+
 #include <cctype>
-#include <iostream>
 #include <string>
 #include <unordered_map>
 
@@ -40,6 +46,7 @@ enum class TokenType {
     NEWLINE,
     END_OF_INPUT,
     INVALID,
+    program,
 };
 
 struct token{
